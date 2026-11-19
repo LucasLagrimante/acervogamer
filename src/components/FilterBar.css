@@ -1,6 +1,8 @@
+/* 78 (HUD fixo) + 42 (assinatura) = 120; antes era 80 e a faixa ficava
+   por baixo do ticker, com o texto do site vazando sobre ele */
 .filter-bar {
   position: fixed;
-  top: 80px;
+  top: 120px;
   left: 0;
   right: 0;
   margin: 0 auto;
@@ -169,7 +171,7 @@
 
 @media (max-width: 860px) {
   .filter-bar {
-    top: 66px;
+    top: 104px;  /* 70 (HUD) + 34 (assinatura no mobile) */
     padding: 0.5rem;
   }
 

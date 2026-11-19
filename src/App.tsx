@@ -18,6 +18,7 @@ import './App.css';
 
 import gamesData from './data/games.json';
 
+import LagrimanteTicker from './components/LagrimanteTicker';
 // three.js chega em chunk separado: o HUD pinta antes do WebGL
 const Experience = lazy(() => import('./three/Experience'));
 
@@ -198,6 +199,7 @@ function App() {
         motionDisabled={reducedMotion}
         onToggleMotion={toggleDeviceOrientation}
       />
+      <LagrimanteTicker current="acervogamer" accent="#05d9e8" />
 
       {mode === 'library' && (
         <>

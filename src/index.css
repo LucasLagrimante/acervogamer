@@ -157,3 +157,16 @@ button.tag-genre:hover { background: rgba(252, 238, 10, 0.1); }
 .neon-text-pink { color: var(--neon-pink); text-shadow: 0 0 12px var(--neon-pink-glow); }
 .neon-text-blue { color: var(--neon-blue); text-shadow: 0 0 12px var(--neon-blue-glow); }
 .neon-text-yellow { color: var(--neon-yellow); text-shadow: 0 0 12px rgba(252, 238, 10, 0.45); }
+
+
+/* Assinatura — faixa fina logo abaixo do HUD, alinhada ao mesmo gutter */
+/* O HUD do Acervo e position:fixed; o slot fica no fluxo e precisa descer
+   abaixo dele, senao o conteudo passa por baixo da barra. */
+.lagrimante-slot {
+  position: relative; z-index: 30; min-height: 40px;
+  margin-top: 78px;  /* altura real medida do HUD fixo */
+  background: linear-gradient(180deg, rgba(7, 4, 26, 0.92), rgba(7, 4, 26, 0.55));
+  border-bottom: 1px solid rgba(5, 217, 232, 0.18);
+}
+.lagrimante-slot .llr { --llr-accent: #05d9e8; --llr-h: 38px; padding-inline: clamp(12px, 3vw, 40px); }
+@media (max-width: 640px) { .lagrimante-slot { margin-top: 70px; } .lagrimante-slot .llr { --llr-h: 34px; padding-inline: 12px; } }
