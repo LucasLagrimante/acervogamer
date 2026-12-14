@@ -165,8 +165,14 @@ button.tag-genre:hover { background: rgba(252, 238, 10, 0.1); }
 .lagrimante-slot {
   position: relative; z-index: 30; min-height: 40px;
   margin-top: 78px;  /* altura real medida do HUD fixo */
-  background: linear-gradient(180deg, rgba(7, 4, 26, 0.92), rgba(7, 4, 26, 0.55));
-  border-bottom: 1px solid rgba(5, 217, 232, 0.18);
+  background: transparent;
 }
-.lagrimante-slot .llr { --llr-accent: #05d9e8; --llr-h: 38px; padding-inline: clamp(12px, 3vw, 40px); }
+.lagrimante-slot .llr {
+  --llr-bg: transparent;
+  --llr-accent: #05d9e8;
+  --llr-line: rgba(5, 217, 232, 0.18);
+  --llr-h: 38px;
+  padding-inline: clamp(12px, 3vw, 40px);
+  border-top: 0;
+}
 @media (max-width: 640px) { .lagrimante-slot { margin-top: 70px; } .lagrimante-slot .llr { --llr-h: 34px; padding-inline: 12px; } }
